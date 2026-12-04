@@ -9,7 +9,7 @@ terminer, filtrer et supprimer des tâches. Les données sont conservées dans l
 - CAMARA ABOUBARCAR : DATA
 - ALLA MARC- VIVIEN : TESTS
 
-## Structure
+### STRUCTURE
 
 public/ -> pages HTML et CSS
 src/ -> code JavaScript
