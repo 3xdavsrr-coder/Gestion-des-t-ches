@@ -7,7 +7,7 @@ terminer, filtrer et supprimer des tâches. Les données sont conservées dans l
 
 - OLABODE DAVID SAMUEL : LEAD
 - CAMARA ABOUBARCAR : DATA
-- ALLA MARC- VIVIEN
+- ALLA MARC- VIVIEN : TESTS
 
 ## Structure
 
@@ -17,28 +17,3 @@ data/ -> données initiales (tasks.json)
 tests/ -> tests automatisés
 .github/workflows/ci.yml -> intégration continue
 Dockerfile, .dockerignore -> conteneurisation
-
-## Lancer avec Docker
-
-```bash
-docker build -t gestion-taches .
-docker run -d -p 8080:80 --name taches gestion-taches
-```
-
-Ouvrir : http://localhost:8080
-
-Arrêter : `docker stop taches && docker rm taches`
-
-## Lancer sans Docker
-
-```bash
-python -m http.server 8000
-```
-
-Ouvrir : http://localhost:8000/public/
-
-## Tests
-
-```bash
-node --test
-```
