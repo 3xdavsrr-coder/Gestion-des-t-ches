@@ -42,10 +42,3 @@ Ouvrir : http://localhost:8000/public/
 ```bash
 node --test
 ```
-
-## Règles de contribution
-
-- Chaque contributeur fait au minimum 5 commits et 1 pull request.
-- Chaque fichier porte son nom et celui de son auteur.
-- La CI vérifie chaque fichier, lance les tests et construit l'image Docker.
-- Le projet est déployé sur une machine de test via Docker.
