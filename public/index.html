@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Fichier : index.html | Auteur : [Votre nom] -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestion des tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Gestion des tâches</h1>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Nouvelle tâche…" required>
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <div class="filters">
+      <button data-filter="all" class="active">Toutes</button>
+      <button data-filter="active">En cours</button>
+      <button data-filter="done">Terminées</button>
+    </div>
+
+    <ul id="task-list"></ul>
+    <p id="counter"></p>
+  </main>
+
+  <script src="../src/tasks.js"></script>
+  <script src="../src/app.js"></script>
+</body>
+</html>
