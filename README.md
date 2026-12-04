@@ -9,8 +9,6 @@ terminer, filtrer et supprimer des tâches. Les données sont conservées dans l
 - CAMARA ABOUBARCAR : DATA
 - ALLA MARC- VIVIEN
 
-Voir [la présentation du projet et la répartition des rôles](docs/repartition-des-roles.md).
-
 ## Structure
 
 public/ -> pages HTML et CSS
